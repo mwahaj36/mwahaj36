@@ -48,5 +48,12 @@ Building at the intersection of retrieval systems, developer tooling, and applie
 
 ---
 
-![Wahaj's GitHub Stats](./generated/stats.svg)  
-![Top Languages](./generated/top-langs.svg)
+<div align="center">
+
+### GitHub
+
+<a href="https://github.com/mwahaj36">Explore my repositories</a> · <a href="https://github.com/mwahaj36?tab=overview&from=2026-01-01&to=2026-12-31">View my contributions</a>
+
+<p>Open to software engineering and machine learning roles. Reach out via <a href="https://www.linkedin.com/in/mwahaj36/">LinkedIn</a> or <a href="mailto:mwahaj25@gmail.com">email</a>.</p>
+
+</div>
