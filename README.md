@@ -52,9 +52,6 @@ Building at the intersection of retrieval systems, developer tooling, and applie
 
 ### GitHub Activity
 
-<img src="./generated/stats.svg" width="700" alt="GitHub profile statistics for the last 12 months" />
-<img src="./generated/top-langs.svg" width="450" alt="Most used programming languages across public repositories" />
-
-<p>Open to software engineering and machine learning roles. Reach out via <a href="https://www.linkedin.com/in/mwahaj36/">LinkedIn</a> or <a href="mailto:mwahaj25@gmail.com">email</a>.</p>
+<img src="./generated/stats.svg"  height="150" alt="GitHub profile statistics for the last 12 months" /> <img src="./generated/top-langs.svg"  height="150" alt="Most used programming languages across public repositories" />
 
 </div>
